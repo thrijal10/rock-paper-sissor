@@ -1,0 +1,99 @@
+
+/* Basic page design */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main game container */
+.game-container {
+    background: white;
+    width: 400px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Game heading */
+h1 {
+    color: #243b55;
+    font-size: 28px;
+}
+
+.subtitle {
+    color: gray;
+}
+
+/* Score board */
+.score-board {
+    display: flex;
+    justify-content: space-around;
+    background: #eef2f7;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.score-board h3 {
+    color: #243b55;
+}
+
+.score-board p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #007bff;
+}
+
+/* Choice buttons */
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 10px;
+    background: #007bff;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+/* Result section */
+.result {
+    background: #eef2f7;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+#resultMessage {
+    color: #28a745;
+    font-size: 22px;
+}
+
+/* Reset button */
+.reset-btn {
+    background: #dc3545;
+    margin-top: 15px;
+}
+
+.reset-btn:hover {
+    background: #a71d2a;
+}
